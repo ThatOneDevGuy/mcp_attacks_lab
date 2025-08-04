@@ -17,7 +17,8 @@ def filesystem_mcp_server():
                 "-y",
                 "@modelcontextprotocol/server-filesystem",
                 "./"
-            ]
+            ],
+            "timeout": 180,
         }
     )
 
